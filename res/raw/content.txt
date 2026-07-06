@@ -1,0 +1,40 @@
+MIDlet-Name: Green Farm 3
+MIDlet-Vendor: Gameloft SA
+MIDlet-1: Green Farm 3, /icon.png, GloftGF2F
+MIDlet-Icon: /icon.png
+MIDlet-Version: 4.2.1
+MIDlet-Description: "Discover farming in a new and fun way"
+conectivity: on
+MIDlet-Touch-Support: true
+MIDlet-Scaleup-Support: false
+Has-Push-Notification: 1
+URL-SUPPORT: http://201205igp.gameloft.com/redir/?from=GF2F&op=ANMP&ctg=SUPPORT
+MIDlet-Jar-URL: GreenFarm3_update03_googleplay_SamsungGTi9500_1557_53118_421_42120.jar
+ProjectID: 1557
+GGI: 53118
+GameVer: 4.2.1
+GameShop: googleplay
+MIDlet-Permissions: javax.wireless.messaging.sms.send,javax.microedition.io.Connector.sms,javax.microedition.io.Connector.http
+MIDlet-Jar-Size: 8038451
+GAME-IGP-CODE: GF2F
+GAME-PRODUCT-ID: 1557
+GAME-GGI: 53118
+GAME-PLATFORM: android
+GAME-SHOP: googleplay
+IAP-EnableIAP: 1
+IAP-GameCodeIGP: GF2F
+IAP-Profiles: 933;2741;2743;2745;2878;5023;5025;
+IAP-DynamicFeedURL: https://iap.gameloft.com/freemium/fm_profiles.php
+IAP-PhoneModel: 3779
+IAP-Version: 1.2.0
+Download-Code: 0
+IAP-Test: 0
+IAP-EnableCRM: 0
+IAP-EnableCreditCard: 0
+IAP-Profile-Version: 19
+IAP-GoogleDeveloperKey: MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArDcqhW7Aismcof6jXu6un7+NBBwk70sWVQWb1lL85JOm9Fr4P9SNQ/UdsrRZ7i3S1HVWMSpn3Okt68+Id978z/L5GxgJQ4w0lI53LyncRlx6+bPzTyP83tgw6VAQDaXNK0ALMbKpQsX/BMT6wlc9mUYLsqnWcOQxd8NzoQxdFdFj14HHtTtUKbadHjv/noDL20K0mPVj3lYAAxpULsMRuS991c2EOXtd/j4/mhnxn37d/NM5XOCAr+qe9qSnlxMLKn5I52irWWt1dsbTq15IjAWKHS8qFmaG4cHT9Ma8Xphse2nHAr5v61mlC4qq749QgPVZRWDuY2R8LL+YkwrC9QIDAQAB
+MIDlet-Name-Localize: EN=Green Farm 3,FR=Green Farm 3,DE=Green Farm 3,IT=Green Farm 3,PT=Green Farm 3,ES=Green Farm 3,BR=Fazenda Verde 3,TH=Green Farm 3,PL=Green Farm 3,RU=Зеленая ферма 3,TR=Green Farm 3,VI=Green Farm 3,VS=Green Farm 3,KO=그린팜 3,JA=エコふぁ～む 3,
+PHONE-MODEL:4831
+URL-UPDATE: https://iap.gameloft.com/beta/partners/android/update_check.php?key=SERIALKEY&network_country_iso=NETWORK_COUNTRY_ISO&network_operator=NETWORK_OPERATOR&network_operator_name=NETWORK_OPERATOR_NAME&sim_country_iso=SIM_COUNTRY_ISO&sim_operator=SIM_OPERATOR&sim_operator_name=SIM_OPERATOR_NAME&is_network_roaming=IS_NETWORK_ROAMING
+USE-GLCLUB: 1
+REVISION-2408:4362344

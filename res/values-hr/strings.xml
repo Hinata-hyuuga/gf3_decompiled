@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="com_facebook_like_button_not_liked">Sviđa mi se</string>
+    <string name="com_facebook_like_button_liked">Označeno sa \"sviđa mi se\"</string>
+    <string name="com_facebook_loginview_log_out_button">Odjava</string>
+    <string name="com_facebook_loginview_log_in_button">Prijava</string>
+    <string name="com_facebook_loginview_log_in_button_long">Prijavi se putem Facebooka</string>
+    <string name="com_facebook_loginview_log_in_button_continue">Nastavak uz Facebook</string>
+    <string name="com_facebook_loginview_logged_in_as">Prijavljeni ste kao: %1$s</string>
+    <string name="com_facebook_loginview_logged_in_using_facebook">Prijavljeni ste putem Facebooka</string>
+    <string name="com_facebook_loginview_log_out_action">Odjava</string>
+    <string name="com_facebook_loginview_cancel_action">Odustani</string>
+    <string name="com_facebook_loading">Učitavanje...</string>
+    <string name="com_facebook_internet_permission_error_title">Pogreška AndroidManifest</string>
+    <string name="com_facebook_internet_permission_error_message">Prijava WebView zahtijeva dopuštenje za INTERNET</string>
+    <string name="com_facebook_tooltip_default">Vi odlučujete – odaberite koje informacije želite podijeliti s aplikacijama.</string>
+    <string name="com_facebook_image_download_unknown_error">Neočekivana pogreška prilikom preuzimanja slike.</string>
+    <string name="com_facebook_share_button_text">Podijeli</string>
+    <string name="com_facebook_send_button_text">Pošalji</string>
+    <string name="com_facebook_device_auth_instructions">Posjetitw &lt;b>facebook.com/device&lt;/b> i unesite gore prikazani kôd.</string>
+    <string name="com_facebook_smart_device_instructions">Za povezivanje svog računa otvorite aplikaciju Facebook na mobilnom uređaju i pročitajte obavijesti.</string>
+    <string name="com_facebook_smart_device_instructions_or">- ILI -</string>
+    <string name="com_facebook_smart_login_confirmation_title">Potvrdi prijavu</string>
+    <string name="com_facebook_smart_login_confirmation_continue_as">Nastavite kao %1$s</string>
+    <string name="com_facebook_smart_login_confirmation_cancel">Ovo niste vi?</string>
+    <string name="string_app_name">100% Games!</string>
+    <string name="string_error_io_exception">Došlo je do pogreške pri preuzimanju. Nije moguće prenijeti igru. Provjerite imate li slodobne memorije na uređaju.</string>
+    <string name="string_error_exception">"Došlo je do problema pri preuzimanju igre.
+Pokušajte ponovno."</string>
+    <string name="string_network_error">Nema veze s poslužiteljem. Provjerite svoju mrežu i pokušajte ponovno.</string>
+    <string name="string_downloading">Preuzimanje…</string>
+    <string name="string_download_finish_dialog_successfull">Preuzimanje uspješno završeno.</string>
+    <string name="string_button_update">Update</string>
+    <string name="string_button_cancel">Cancel</string>
+    <string name="string_ask_new_version">"A new version of the widget is available.
+Please update to stay tuned for our latest games."</string>
+    <string name="string_confirmation_exit">Sigurno želite izaći?</string>
+    <string name="string_confirmation_cancel">Sigurno želite odustati?</string>
+    <string name="string_COMMAND_YES">Da</string>
+    <string name="string_COMMAND_NO">Ne</string>
+</resources>

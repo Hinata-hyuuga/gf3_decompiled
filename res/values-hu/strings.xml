@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="com_facebook_like_button_not_liked">Tetszik</string>
+    <string name="com_facebook_like_button_liked">Kedvelt</string>
+    <string name="com_facebook_loginview_log_out_button">Kijelentkezés</string>
+    <string name="com_facebook_loginview_log_in_button">Belépés</string>
+    <string name="com_facebook_loginview_log_in_button_long">Bejelentkezés Facebookkal</string>
+    <string name="com_facebook_loginview_log_in_button_continue">Folytatás a Facebookkal</string>
+    <string name="com_facebook_loginview_logged_in_as">Bejelentkezve %1$s néven</string>
+    <string name="com_facebook_loginview_logged_in_using_facebook">Bejelentkezve a Facebook használatával</string>
+    <string name="com_facebook_loginview_log_out_action">Kijelentkezés</string>
+    <string name="com_facebook_loginview_cancel_action">Mégsem</string>
+    <string name="com_facebook_loading">Betöltés…</string>
+    <string name="com_facebook_internet_permission_error_title">AndroidManifest hiba</string>
+    <string name="com_facebook_internet_permission_error_message">A WebView-bejelentkezéshez „INTERNET” jogosultság szükséges.</string>
+    <string name="com_facebook_tooltip_default">Te irányítasz – válaszd ki, milyen adatokat szeretnél megosztani az alkalmazásokkal.</string>
+    <string name="com_facebook_image_download_unknown_error">Váratlan hiba történt a kép letöltésekor.</string>
+    <string name="com_facebook_share_button_text">Megosztás</string>
+    <string name="com_facebook_send_button_text">Küldés</string>
+    <string name="com_facebook_device_auth_instructions">Keresd fel a &lt;b>facebook.com/device&lt;/b> címet, és írd be a fent megjelenített kódot.</string>
+    <string name="com_facebook_smart_device_instructions">A fiók hozzákapcsolásához nyisd meg a mobilkészülékeden a Facebook alkalmazást, és nézd meg az értesítéseket.</string>
+    <string name="com_facebook_smart_device_instructions_or">- VAGY -</string>
+    <string name="com_facebook_smart_login_confirmation_title">Bejelentkezés megerősítése</string>
+    <string name="com_facebook_smart_login_confirmation_continue_as">Folytatás mint %1$s</string>
+    <string name="com_facebook_smart_login_confirmation_cancel">Nem te vagy az?</string>
+    <string name="string_app_name">100% Games!</string>
+    <string name="string_error_io_exception">Hiba történt a fájl letöltése közben. Nem lehet írni a külső tárolóra. Kérjük, ellenőrizd, hogy van-e elegendő szabad terület.</string>
+    <string name="string_error_exception">"Hiba történt a játék letöltése közben.
+Kérjük, próbáld meg újra."</string>
+    <string name="string_network_error">Nem sikerült kapcsolódni a kiszolgálóhoz. Kérjük, ellenőrizze a hálózati kapcsolatot és próbálja újra.</string>
+    <string name="string_downloading">Letöltés…</string>
+    <string name="string_download_finish_dialog_successfull">A letöltés sikeresen befejeződött.</string>
+    <string name="string_button_update">Update</string>
+    <string name="string_button_cancel">Cancel</string>
+    <string name="string_ask_new_version">"A new version of the widget is available.
+Please update to stay tuned for our latest games."</string>
+    <string name="string_confirmation_exit">Biztosan szeretnél kilépni?</string>
+    <string name="string_confirmation_cancel">Biztosan szeretné megszakítani?</string>
+    <string name="string_COMMAND_YES">Igen</string>
+    <string name="string_COMMAND_NO">Nem</string>
+</resources>

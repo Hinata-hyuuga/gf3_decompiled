@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="com_facebook_like_button_not_liked">Gilla</string>
+    <string name="com_facebook_like_button_liked">Gillat</string>
+    <string name="com_facebook_loginview_log_out_button">Logga ut</string>
+    <string name="com_facebook_loginview_log_in_button">Logga in</string>
+    <string name="com_facebook_loginview_log_in_button_long">Logga in med Facebook</string>
+    <string name="com_facebook_loginview_log_in_button_continue">Fortsätt med Facebook</string>
+    <string name="com_facebook_loginview_logged_in_as">Inloggad som: %1$s</string>
+    <string name="com_facebook_loginview_logged_in_using_facebook">Inloggad med Facebook</string>
+    <string name="com_facebook_loginview_log_out_action">Logga ut</string>
+    <string name="com_facebook_loginview_cancel_action">Avbryt</string>
+    <string name="com_facebook_loading">Laddar ...</string>
+    <string name="com_facebook_internet_permission_error_title">AndroidManifest-fel</string>
+    <string name="com_facebook_internet_permission_error_message">WebView-inloggning kräver INTERNET-åtkomst</string>
+    <string name="com_facebook_tooltip_default">Du bestämmer – välj vilken information du vill dela med appar.</string>
+    <string name="com_facebook_image_download_unknown_error">Ett oväntat fel inträffade när en bild skulle laddas ned.</string>
+    <string name="com_facebook_share_button_text">Dela</string>
+    <string name="com_facebook_send_button_text">Skicka</string>
+    <string name="com_facebook_device_auth_instructions">Gå till &lt;b>facebook.com/device&lt;/b> och skriv in koden som visas ovan.</string>
+    <string name="com_facebook_smart_device_instructions">Koppla ditt konto genom att öppna Facebook-appen på din mobila enhet och leta efter aviseringar.</string>
+    <string name="com_facebook_smart_device_instructions_or">- ELLER -</string>
+    <string name="com_facebook_smart_login_confirmation_title">Bekräfta inloggning</string>
+    <string name="com_facebook_smart_login_confirmation_continue_as">Fortsätt som %1$s</string>
+    <string name="com_facebook_smart_login_confirmation_cancel">Inte du?</string>
+    <string name="string_app_name">100% Games!</string>
+    <string name="string_error_io_exception">Filnedladdningsfel. Det gick inte att skriva till externt lagringsutrymme. Kontrollera att det finns tillräckligt med ledigt minne.</string>
+    <string name="string_error_exception">"Ett fel inträffade vid nedladdning av spelet.
+Försök igen."</string>
+    <string name="string_network_error">Anslutningen till servern misslyckades. Kontrollera att nätverket är tillgängligt och försök igen.</string>
+    <string name="string_downloading">Laddar ned ...</string>
+    <string name="string_download_finish_dialog_successfull">Nedladdningen har slutförts.</string>
+    <string name="string_button_update">Update</string>
+    <string name="string_button_cancel">Cancel</string>
+    <string name="string_ask_new_version">"A new version of the widget is available.
+Please update to stay tuned for our latest games."</string>
+    <string name="string_confirmation_exit">Är du säker på att du vill avsluta?</string>
+    <string name="string_confirmation_cancel">Är du säker på att du vill avbryta?</string>
+    <string name="string_COMMAND_YES">Ja</string>
+    <string name="string_COMMAND_NO">Nej</string>
+</resources>

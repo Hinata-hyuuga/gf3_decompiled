@@ -1,0 +1,711 @@
+Manifest-Version: 1.0
+Created-By: 1.8.0_151 (Oracle Corporation)
+
+Name: res/layout/tapjoy_virtualgoods.xml
+SHA1-Digest: EL7kAFVgcM0UHFH+Vup03c/GmdE=
+
+Name: assets/800x480/PL
+SHA1-Digest: PNOhsxst9Q8A8VDpYdLHgr+z+30=
+
+Name: res/drawable-ldpi-v11/pn_status_icon.png
+SHA1-Digest: 4nELx4vQYAqgE0Mg5cAvl/TLAcM=
+
+Name: res/layout/com_facebook_activity_layout.xml
+SHA1-Digest: Br1oW40LKf74mZb6iFWmIvn/Boc=
+
+Name: res/mipmap-xhdpi-v4/ic_pn8.png
+SHA1-Digest: dVmJdHOui3UQIBFwMeTz3/iUi1o=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_black_background.9.png
+SHA1-Digest: +DxTpyUKpT11iz68MG1Q0iB2EvA=
+
+Name: res/layout/iap_layout_osconfirmation.xml
+SHA1-Digest: oND8yCXszpZU842Z4v6xBKknvoc=
+
+Name: res/layout/layout_downloading_dialog.xml
+SHA1-Digest: 3rQzmglEXUgCLB0O+FHhdYyuHvw=
+
+Name: res/drawable/background_update.jpg
+SHA1-Digest: dn4Zqdtibuvq9SGWJI8FosxNLvc=
+
+Name: res/drawable/leftarrow.png
+SHA1-Digest: AMhH0FVDWODmujryQ1u4LKDOf0M=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_black_xout.png
+SHA1-Digest: ikp9eJ1dNvy27OSM3ScVp7zEzyc=
+
+Name: res/layout/video_loading_progress.xml
+SHA1-Digest: ERdQ3/Iisukt6CSZEs3vkMksSbA=
+
+Name: res/drawable-hdpi-v4/tw_widget_progressbar_effect_holo_light.png
+SHA1-Digest: b/zN2s0TZYZcIMlnXbHVxeS82d4=
+
+Name: res/drawable/close.png
+SHA1-Digest: MX2X4LqYdQrMmR0xPvXy9uET2lY=
+
+Name: assets/800x480/11
+SHA1-Digest: wFwjWL7lJbhteFpZb8jy7/LgrtI=
+
+Name: res/drawable/default_video_poster.png
+SHA1-Digest: cf6YhMCGPjSYaXoyRNXQVObj+5A=
+
+Name: assets/800x480/10
+SHA1-Digest: mpqOVE5bhnOswhFwaaX+Y0o43RQ=
+
+Name: res/drawable-xxxhdpi-v4/ic_launcher.png
+SHA1-Digest: 9ieT0U1viyh1UPTXkKsgthAFh9U=
+
+Name: res/drawable/background_dialog_title2.png
+SHA1-Digest: lu0ZTe4Wlowb2y8SorxisTZeE+0=
+
+Name: res/drawable/com_facebook_auth_dialog_header_background.xml
+SHA1-Digest: B5lWXQcvnFCQ294ETjAW8xAdiFc=
+
+Name: res/mipmap-hdpi-v4/ic_launcher.png
+SHA1-Digest: Uk/Er7zsPJOZIJoo2/T6aGi23I0=
+
+Name: res/drawable/close_button_pressed.png
+SHA1-Digest: amu1gxSShYjeyLcmwZJ6s4hPOc4=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_black_bottomnub.png
+SHA1-Digest: U5WqIiU/joRWpleUxbwoh9Dr5Kg=
+
+Name: res/raw/color_profile.conf
+SHA1-Digest: pigJKHmHNxK3DRFloINJsOk7L0E=
+
+Name: resources.arsc
+SHA1-Digest: PHoA+hQv8sFUWHbvH2+meK9UGuk=
+
+Name: res/layout/tapjoy_virtualgoods_purchaseitems_row.xml
+SHA1-Digest: n6oVrhW/AXy+nlsjIk6w26bmsaM=
+
+Name: assets/800x480/15
+SHA1-Digest: oUME7dmzrWCmHNNrU98YxCdxRZM=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_blue_topnub.png
+SHA1-Digest: A5RVOew4XVzPAmqdSQHqKACOHXg=
+
+Name: assets/800x480/14
+SHA1-Digest: rkaTTULAse9Y9MqfLjDaoISNSog=
+
+Name: assets/800x480/13
+SHA1-Digest: o8Gg+AmkgFMA4zCg9lYkDRhmQH4=
+
+Name: res/drawable-mdpi-v4/com_facebook_button_send_icon_white.png
+SHA1-Digest: R5kOBI5lKCPVcxCeiBi49N367Hk=
+
+Name: assets/800x480/12
+SHA1-Digest: FSDaFaqrZLskMzJKMUK5Cf9q7og=
+
+Name: AndroidManifest.xml
+SHA1-Digest: 7RhCKYxMaDC0OSbnmFxP3mAs4So=
+
+Name: support.txt
+SHA1-Digest: w2jZ9lLBO09+cu87bEv08629EiI=
+
+Name: res/drawable-hdpi-v9/pn_status_icon.png
+SHA1-Digest: 4nELx4vQYAqgE0Mg5cAvl/TLAcM=
+
+Name: res/layout/iap_layout_osconfirmation_sp_directiap.xml
+SHA1-Digest: WaoNbJBZFvOSudiOkHp9v4nikJ0=
+
+Name: res/layout-v17/com_facebook_smart_device_dialog_fragment.xml
+SHA1-Digest: O2I5S6tZpxs1fNQH/XvwZ4VP7jY=
+
+Name: res/drawable/com_facebook_button_icon.xml
+SHA1-Digest: nHc8q+gjNCYVdM7HCdhSF3OVU4I=
+
+Name: res/mipmap-ldpi-v4/ic_pn8.png
+SHA1-Digest: 3pMYqmFVl22cSIA7iDgAH1N9X0s=
+
+Name: assets/800x480/BR
+SHA1-Digest: 6xL3Wu/Igv4oGL9bPhBuuwROKFs=
+
+Name: res/drawable-mdpi-v4/com_facebook_button_icon_white.png
+SHA1-Digest: DO4DDyKW/+pVjYnmMBvRKZLiAMs=
+
+Name: res/drawable-xhdpi-v11/pn_status_icon.png
+SHA1-Digest: n9o/bdnpiMHutuUulut2imPWvc0=
+
+Name: res/drawable-xxhdpi-v4/com_facebook_button_like_icon_selected.pn
+ g
+SHA1-Digest: DTPdcyeDe7WBc+LUgdzpcPriOyI=
+
+Name: assets/800x480/RU
+SHA1-Digest: MOUPKVdx4ThPctuCybb5qZJN6Cs=
+
+Name: res/drawable-hdpi-v11/pn_status_icon.png
+SHA1-Digest: ZqNe2HnVsw/2s/2cDJkjmHW0Pvk=
+
+Name: assets/800x480/11.4
+SHA1-Digest: 9aUyIVEVy+hugGk3FQ1Y/Y7I/vE=
+
+Name: assets/800x480/11.3
+SHA1-Digest: 8k9vfE0CE7Q4mphMb4uVFQ9bmGE=
+
+Name: res/layout/com_facebook_smart_device_dialog_fragment.xml
+SHA1-Digest: DTweUqu0CgLUU24LQfntt7AGTLI=
+
+Name: assets/800x480/11.6
+SHA1-Digest: xOOwtx6xRtvea8bIXnuamzolG8U=
+
+Name: res/layout/iap_webview.xml
+SHA1-Digest: +LUblk7CHl00DiFNwVCaTwz92Rc=
+
+Name: assets/800x480/11.5
+SHA1-Digest: UgHbVL2W9CaimoBlVnOWl4tPUS8=
+
+Name: assets/800x480/11.2
+SHA1-Digest: jTllQE/aF1k4vj8jqSMBMixrIFs=
+
+Name: res/drawable/com_facebook_send_button_icon.xml
+SHA1-Digest: ExkJIFZPneYd12ne5dl+XaZqpm4=
+
+Name: assets/800x480/11.1
+SHA1-Digest: qBsOBchvSHmX8O8mtqrsL9C+vZM=
+
+Name: res/layout/activity_main.xml
+SHA1-Digest: sBUFdvkRAS9BWSRwLf14zd1JyYk=
+
+Name: lib/armeabi-v7a/libnativeU.so
+SHA1-Digest: NtIHZfccFJDpGiBxicqxqwYyjZA=
+
+Name: assets/800x480/9.1
+SHA1-Digest: L+hGHSPna8nX4KIbhJxSKsnGC0I=
+
+Name: assets/800x480/11.7
+SHA1-Digest: /hQq+jLCEBGbzHl0ou880sLnBgM=
+
+Name: assets/800x480/9.3
+SHA1-Digest: 6KP0Klx7hA7Es53BKPSYEloEuLA=
+
+Name: res/drawable-ldpi-v4/pn_status_icon.png
+SHA1-Digest: jt3Qg93Zlz8cmTwmK8qSPogsdZg=
+
+Name: assets/800x480/9.2
+SHA1-Digest: r39Zb9l0M2MbI089nd3eOQCsVfc=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_blue_background.9.png
+SHA1-Digest: ewmojyQLbwcPjW/HwZL3ryTwxZQ=
+
+Name: assets/800x480/9.5
+SHA1-Digest: 3EKtpYJ4DL6jyhwXOndvcCGSD1s=
+
+Name: assets/800x480/9.4
+SHA1-Digest: LMUAtcB/YUYCAaoKaNohqFwjl7g=
+
+Name: assets/800x480/InitialFeed.bin
+SHA1-Digest: RssPYP/aM6AjS+xawXIPQMxTslE=
+
+Name: res/drawable/bkgrnd.png
+SHA1-Digest: KB2UiWMTqboFB3ETVobUhDAxoYU=
+
+Name: res/drawable/style_progressbar_downloading.xml
+SHA1-Digest: XKlxPyNs8KiFnCwhdPWEuZmrXfY=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_black_xout.png
+SHA1-Digest: r3D39uYdVL5rhaXdAcPwZaSc0HE=
+
+Name: assets/800x480/TR
+SHA1-Digest: J94+TlcX60VEQNpBQwwLfKinYDc=
+
+Name: res/raw/serialkey.txt
+SHA1-Digest: 2jmj7l5rSw0yVb/vlWAYkK/YBwk=
+
+Name: res/drawable/ic_background.png
+SHA1-Digest: vd77AK8raBWHYXJ/6ml3JC0KlTk=
+
+Name: res/drawable-mdpi-v4/ic_launcher.png
+SHA1-Digest: 9ieT0U1viyh1UPTXkKsgthAFh9U=
+
+Name: assets/800x480/TH
+SHA1-Digest: SBPBYKJIfhJ6beXMeUo2GCLBYqc=
+
+Name: res/drawable-hdpi-v4/pn_status_icon.png
+SHA1-Digest: ZqNe2HnVsw/2s/2cDJkjmHW0Pvk=
+
+Name: res/drawable-mdpi-v4/com_facebook_button_like_icon_selected.png
+SHA1-Digest: GYJHDiW8lSyOgd2FQB0VXmxY9n4=
+
+Name: res/layout/com_facebook_device_auth_dialog_fragment.xml
+SHA1-Digest: 7T2oaoJQLlqg+LE4IF+SSfqko5w=
+
+Name: res/mipmap-hdpi-v4/ic_pn8.png
+SHA1-Digest: Uk/Er7zsPJOZIJoo2/T6aGi23I0=
+
+Name: res/mipmap-xxhdpi-v4/ic_pn8.png
+SHA1-Digest: uuqOxOfR+q0lWUNdw2tEjd++xv4=
+
+Name: res/drawable/refresh.png
+SHA1-Digest: ICzMm1PplCbd7aEfnuqUxvjb0Lk=
+
+Name: assets/800x480/LATAM
+SHA1-Digest: T7XyRmAmcezqJ7/2dryWqMz/95w=
+
+Name: res/drawable/com_facebook_auth_dialog_cancel_background.xml
+SHA1-Digest: /mH1qF0zJF+syyC78aQDAYtPPl8=
+
+Name: assets/800x480/DE
+SHA1-Digest: 3hIT9nqpmhvsG0ZaGp2z22oDtcg=
+
+Name: res/drawable-mdpi-v4/com_facebook_button_send_icon_blue.png
+SHA1-Digest: X+h8J9BmRtXwwc0Otq8FVE4qqxM=
+
+Name: assets/800x480/iaks
+SHA1-Digest: S+rb4ziFO0A5BkAYS3VYMOg0zOg=
+
+Name: res/drawable/icon_g.png
+SHA1-Digest: D49HvrzVbU6vFbc8838w11GPbKA=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_black_background.9.pn
+ g
+SHA1-Digest: 2xgU0++/KN5qhzcL/Lhz8p8cTNU=
+
+Name: res/drawable-xhdpi-v4/com_facebook_button_send_icon_white.png
+SHA1-Digest: W3cehOIuaujdWGqGh/4Ar2Pb5ws=
+
+Name: res/layout/iap_layout_osselection_cc.xml
+SHA1-Digest: ZvdNfBys9RH60rQ0XY1qk5t1t4U=
+
+Name: lib/x86/libnativeU.so
+SHA1-Digest: bz/iSvVPaNwaFSH7YKvoWCpasEY=
+
+Name: assets/800x480/7
+SHA1-Digest: MjKxdbT6LhZ815TAvdbfIOseC+g=
+
+Name: res/drawable/com_facebook_button_background.xml
+SHA1-Digest: SBv1i4SG47t/z+ixQbcQJ3jYXBk=
+
+Name: assets/800x480/8
+SHA1-Digest: EwGvGrbKw7iSxBusq1yhC/UIzzc=
+
+Name: assets/800x480/9
+SHA1-Digest: iJazsSp00qmqO/x1nM7i9a4nlFo=
+
+Name: assets/800x480/ES
+SHA1-Digest: UsKDOMCNolzgK4N3xYAYTlH2KMA=
+
+Name: res/drawable-xxhdpi-v4/com_facebook_button_send_icon_white.png
+SHA1-Digest: VTRriJMtr5FA4/hdadO/oAxu+Is=
+
+Name: res/drawable/com_facebook_button_like_background.xml
+SHA1-Digest: 6kYZ8s/CDws6OM1jFQkuzCmcNr4=
+
+Name: assets/800x480/EN
+SHA1-Digest: Hm0E5evfwZpaNvNShaihrWkWVJ0=
+
+Name: assets/800x480/0
+SHA1-Digest: fWk63FdtS4xcYPKUOQGT7r0HsXA=
+
+Name: res/raw/mraid.js
+SHA1-Digest: Vj3WaSLYPClsDHGcwSiyvYoa1PU=
+
+Name: assets/800x480/1
+SHA1-Digest: 1jv3aiuY+To2yAcrLMk1NDM9r4w=
+
+Name: assets/800x480/2
+SHA1-Digest: Lqv0yx4PqrqVJP/xwxAYtyh7zts=
+
+Name: assets/800x480/3
+SHA1-Digest: UQsBjLNGXvcfAjYT0LSbZfMMc50=
+
+Name: res/raw/pbkey.txt
+SHA1-Digest: ZPS/U+pGuCJlVFgVzG4JQY3Dl6E=
+
+Name: assets/800x480/4
+SHA1-Digest: K6w/Wlnh0fZU/7lQMySoQZQhRZI=
+
+Name: assets/800x480/5
+SHA1-Digest: p7qce8yllxgUGUmxspOh3NWgrno=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_blue_xout.png
+SHA1-Digest: 2qhmOeK/WbRP91Co0a4OVxycJuo=
+
+Name: res/drawable/tapjoy_buttonnormal.xml
+SHA1-Digest: E5BEIOHAME2/udaQo0P6uT16WkI=
+
+Name: assets/800x480/6
+SHA1-Digest: NhaHCj1G1M0Mz72vxNJKAQGLtko=
+
+Name: res/drawable-hdpi-v4/com_facebook_button_send_icon_white.png
+SHA1-Digest: pETctitSEdoplf9mv+R5ngQIAt0=
+
+Name: res/drawable-xhdpi-v4/com_facebook_button_icon_blue.png
+SHA1-Digest: M1BpzzxWh4B0X1LXb+MPPX64Mig=
+
+Name: res/layout-v17/com_facebook_device_auth_dialog_fragment.xml
+SHA1-Digest: 5RXnbW1o5mAHIqaXLdaNXWGtnsc=
+
+Name: res/mipmap-xhdpi-v4/ic_launcher.png
+SHA1-Digest: dVmJdHOui3UQIBFwMeTz3/iUi1o=
+
+Name: res/layout/mraid_browser.xml
+SHA1-Digest: SpK+CxLbZq8d1BYNqY9y7OYJdAY=
+
+Name: assets/800x480/VI
+SHA1-Digest: fZt7PWsEbZsRCy8o+iPPLXE35vg=
+
+Name: assets/800x480/FR
+SHA1-Digest: Z6ypt2X71tHgqW12PAKZ8ckRvS4=
+
+Name: res/drawable-v21/com_facebook_favicon_blue.xml
+SHA1-Digest: EgTPdMsJELZTCDQu/L4oBonXnyo=
+
+Name: res/drawable-xhdpi-v4/com_facebook_button_icon_white.png
+SHA1-Digest: m2SsiKQTL6ODSYkVUIYlTpO7mvg=
+
+Name: res/drawable-xxhdpi-v4/ic_launcher.png
+SHA1-Digest: 9ieT0U1viyh1UPTXkKsgthAFh9U=
+
+Name: res/drawable-v21/com_facebook_button_login_logo.xml
+SHA1-Digest: fYoSvHh7ZEoGK7w5v7h8qXNpWtU=
+
+Name: res/layout/main.xml
+SHA1-Digest: eyvfrIZr/NiYEWB3VLE7Yf9Yj8g=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_blue_topnub.png
+SHA1-Digest: g0+x5u4uUe4YMevi8obrQWjqxwk=
+
+Name: assets/800x480/888
+SHA1-Digest: c2m4LSo9GrKCfm4ILEobMxmzpbY=
+
+Name: res/drawable/layout_background_dialog.png
+SHA1-Digest: swWg/Nc9atXRLRSEYvngD0SomXY=
+
+Name: res/drawable/tw_widget_progressbar_effect_holo_light.png
+SHA1-Digest: b/zN2s0TZYZcIMlnXbHVxeS82d4=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_blue_background.9.png
+SHA1-Digest: sC70NtI1TOrQ25tTttVbTOvGpzY=
+
+Name: res/layout/iap_osconfirmation_germany.xml
+SHA1-Digest: ib4br0doqVWUxNsGLzm9vuFjTxM=
+
+Name: res/drawable/dialog_full_holo_light.9.png
+SHA1-Digest: bPvSbDfhzv+ftU4sAUxL8q4XjVE=
+
+Name: res/drawable/loadingbar_foreground.png
+SHA1-Digest: hJm6ykpJeE3DgzFTuVh1CZa/k2s=
+
+Name: res/drawable/unrightarrow.png
+SHA1-Digest: 2Jk5KSa9ZkKij7m4c8Jz9JIR2aM=
+
+Name: res/mipmap-xxxhdpi-v4/ic_launcher.png
+SHA1-Digest: 9zRpR1rOHSGXgucUhagN+wSQw3o=
+
+Name: res/drawable/com_facebook_button_send_background.xml
+SHA1-Digest: yNx74rT849CC0C+zt4vvtMBDVZo=
+
+Name: res/drawable-hdpi-v4/com_facebook_button_icon_white.png
+SHA1-Digest: 7TpdYKtNN9cyn7JpPT7589+Br9I=
+
+Name: res/layout/iap_layout_osselection_sms_method.xml
+SHA1-Digest: owMVjo1UzryWjt3BwdujhTCdgio=
+
+Name: res/drawable-mdpi-v11/pn_status_icon.png
+SHA1-Digest: 4nELx4vQYAqgE0Mg5cAvl/TLAcM=
+
+Name: res/drawable/close_button_normal.png
+SHA1-Digest: RYSK99H//1s3Rj13L2sLYGi33l0=
+
+Name: res/mipmap/ic_launcher.png
+SHA1-Digest: Qc7yUsaB0Opu4k3vl/tiTaKKpm8=
+
+Name: res/drawable/tapjoy_virtualgoods_error.png
+SHA1-Digest: M/izr8vBQr7bmDWGo4AP0dM+pCI=
+
+Name: res/drawable-mdpi-v4/tw_widget_progressbar_holo_light.png
+SHA1-Digest: 26digt0I7NiytRQ9m7b3jFEiDE8=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_black_background.9.png
+SHA1-Digest: uxEQ5CeVdDLdVI/wV2UpqEvNpQ4=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_black_topnub.png
+SHA1-Digest: dhwcVkB1xFmtB1vdF29/9hIbKXQ=
+
+Name: assets/800x480/999
+SHA1-Digest: +8Hkk2CGsRPMwaW5/MKCrFIS3RM=
+
+Name: res/drawable/com_facebook_auth_dialog_background.xml
+SHA1-Digest: l8sHQam0a8+eneQ10nNs7HCM8JE=
+
+Name: res/drawable/info_but.png
+SHA1-Digest: qN5ZRiovUre1nBITHrWDyVcL6Zg=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_blue_xout.png
+SHA1-Digest: hiMOnqiD7IOAhOQOixUcFYPpm7E=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_blue_xout.png
+SHA1-Digest: jc6rTpT9K/e8ZJLYRmFetntV0xQ=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_blue_bottomnub.png
+SHA1-Digest: P4tfmGbYAzKLq8I/oRkTveuh+Bg=
+
+Name: res/drawable-xxhdpi-v4/com_facebook_button_icon_blue.png
+SHA1-Digest: AVcN4KbU9bkIl9Vho9QdcmV2R64=
+
+Name: res/raw/content.txt
+SHA1-Digest: GmTLXNeAOgll8QXGLLfjwACm1+I=
+
+Name: res/drawable-mdpi-v4/tw_widget_progressbar_effect_holo_light.png
+SHA1-Digest: b/zN2s0TZYZcIMlnXbHVxeS82d4=
+
+Name: res/layout/softkeyboardactivity.xml
+SHA1-Digest: 42vTti+YFofNwMvYRPngszhkifc=
+
+Name: res/layout/tapjoy_virtualgoods_reconnectvirtualgoods.xml
+SHA1-Digest: cuIBVq97FrGnSflMHOi6lwGDZc0=
+
+Name: res/layout/iap_layout_osconfirmation_sp.xml
+SHA1-Digest: iGWwafAoUXlDNHkyMPigeFZanAs=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_black_bottomnub.png
+SHA1-Digest: 3ov1gH1l7FHDDk4z3f3DyYKlPdI=
+
+Name: res/drawable/loadingbar_background.png
+SHA1-Digest: 0hLNoGD28Yq9p/mlDHKI18fKLkM=
+
+Name: assets/800x480/IT
+SHA1-Digest: CUx1hao4ZqmXzBwjcPfcLwNlFYg=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_blue_bottomnub.png
+SHA1-Digest: gZ4ceziFMSSKqZ7QfwhDGGeIqZw=
+
+Name: res/xml/provider_paths.xml
+SHA1-Digest: PA6NX5xJUYHywb3ZOZDAbbLC5ck=
+
+Name: res/mipmap-xxxhdpi-v4/ic_pn8.png
+SHA1-Digest: 9zRpR1rOHSGXgucUhagN+wSQw3o=
+
+Name: res/layout/custom_notification_layout.xml
+SHA1-Digest: ArQ0cKg2FHYQXTxH7zju770Li/U=
+
+Name: res/drawable-xhdpi-v4/tw_widget_progressbar_effect_holo_light.pn
+ g
+SHA1-Digest: 5tbZnWYG3AAOhKxXQ5OdFXf9r54=
+
+Name: res/drawable-hdpi-v4/tw_widget_progressbar_holo_light.png
+SHA1-Digest: 26digt0I7NiytRQ9m7b3jFEiDE8=
+
+Name: res/drawable/com_facebook_button_login_logo.xml
+SHA1-Digest: 3BcAE+aASgl1nxjSSIEpWaELUgk=
+
+Name: res/drawable/tapjoy_gradientline.xml
+SHA1-Digest: uv2lRlfGZ6Yq0N0Wy3385FrH+eE=
+
+Name: res/drawable/progressbar_middle.xml
+SHA1-Digest: aAMK4ODSOfIYxRALcsFOGlB+r5U=
+
+Name: res/drawable-hdpi-v4/com_facebook_button_send_icon_blue.png
+SHA1-Digest: KFM7MS8S30HdL/KzLc93zrOu9N8=
+
+Name: res/drawable-ldpi-v9/pn_status_icon.png
+SHA1-Digest: 4nELx4vQYAqgE0Mg5cAvl/TLAcM=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_black_topnub.png
+SHA1-Digest: bileSKgGbVFTzhetT2qftDyH5Pg=
+
+Name: res/drawable/pn_custom_icon.png
+SHA1-Digest: Yt8igOMBBcDuRa/plfNz7fsuSDY=
+
+Name: assets/800x480/JP
+SHA1-Digest: AI7uFvrqopSI6Ne7ELB8yWoeu6Y=
+
+Name: res/drawable-mdpi-v4/pn_status_icon.png
+SHA1-Digest: 4nELx4vQYAqgE0Mg5cAvl/TLAcM=
+
+Name: res/mipmap-mdpi-v4/ic_launcher.png
+SHA1-Digest: 5wLAhsIZTGaXW2hOwOGjISKbCyc=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_black_xout.png
+SHA1-Digest: b4kBnHi206kks7LiLWj8d3En/QE=
+
+Name: res/drawable/tapjoy_buttonselected.xml
+SHA1-Digest: WIVuabsfkMGigE+BK1uVcL2wHK4=
+
+Name: res/drawable-xhdpi-v4/com_facebook_button_like_icon_selected.png
+SHA1-Digest: sXmiOCGzqP35R4KapkgfkP4ggoo=
+
+Name: res/color/com_facebook_send_button_text_color.xml
+SHA1-Digest: d20jDUnvGSwKqsELyEvXyd2mvzI=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_blue_topnub.png
+SHA1-Digest: t6RFB0toPBuxmwgN3Ph5M6ZhA2s=
+
+Name: res/layout/iap_layout_autodetect_country.xml
+SHA1-Digest: XTCo8OB6mmvdDBTCwM4T1Dscn+g=
+
+Name: res/drawable-mdpi-v9/pn_status_icon.png
+SHA1-Digest: 4nELx4vQYAqgE0Mg5cAvl/TLAcM=
+
+Name: res/drawable-xxhdpi-v4/tw_widget_progressbar_effect_holo_light.p
+ ng
+SHA1-Digest: 8FTuPKWCqdM+58Pvg8ig16TCqBI=
+
+Name: assets/800x480/KR
+SHA1-Digest: AYC3S3Kg6oV4+mZjvxUlFV0Y7cc=
+
+Name: res/drawable/com_facebook_button_login_silver_background.xml
+SHA1-Digest: fb41/Fv6pwZ8ZwOLO5h6Cas3kag=
+
+Name: assets/IAP_profiles
+SHA1-Digest: cLNkBcuMn4x164u/jIVtd9AGDnE=
+
+Name: res/mipmap-anydpi-v26/ic_launcher.xml
+SHA1-Digest: KtUpVi3Q9NTepEONolJU8ReGO/k=
+
+Name: res/mipmap-xxhdpi-v4/ic_launcher.png
+SHA1-Digest: uuqOxOfR+q0lWUNdw2tEjd++xv4=
+
+Name: res/drawable/rightarrow.png
+SHA1-Digest: fJiDydrwwv/KMbOu633hbzVh4OY=
+
+Name: res/menu/activity_main.xml
+SHA1-Digest: Ieci0Zn5vtGMnLm0Pr2TidScyII=
+
+Name: res/drawable-xhdpi-v4/com_facebook_button_send_icon_blue.png
+SHA1-Digest: DOH3jzsXTGeu6sBwj/v30tMnUJk=
+
+Name: res/raw/crc.bin
+SHA1-Digest: 2jmj7l5rSw0yVb/vlWAYkK/YBwk=
+
+Name: res/drawable/tapjoy_tablerowstates.xml
+SHA1-Digest: wZaR1d0HUEUbNEqXSJYL7aTM9j4=
+
+Name: res/drawable-mdpi-v4/com_facebook_profile_picture_blank_portrait
+ .png
+SHA1-Digest: 9kGOeq/tVClWE7Lz9AgjtukRZnQ=
+
+Name: res/drawable-mdpi-v4/com_facebook_close.png
+SHA1-Digest: 1Epu1ZvHA6xgqhVjVRLYkhkEEuU=
+
+Name: res/drawable/tapjoy_virtualgoods_row_bg.xml
+SHA1-Digest: 6xNELKj3Ph2nHB7TTyAJEbqLI6A=
+
+Name: res/drawable-xhdpi-v4/tw_widget_progressbar_holo_light.png
+SHA1-Digest: qs1WgzTtZQ0UxH8gvjj5pvenrDo=
+
+Name: res/drawable/tw_widget_progressbar_holo_light.png
+SHA1-Digest: 26digt0I7NiytRQ9m7b3jFEiDE8=
+
+Name: res/drawable-xhdpi-v9/pn_status_icon.png
+SHA1-Digest: ZqNe2HnVsw/2s/2cDJkjmHW0Pvk=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_black_topnub.png
+SHA1-Digest: 9tDPjBFM8mI3WrSgRAKo9/soeaE=
+
+Name: res/drawable-ldpi-v4/ic_launcher.png
+SHA1-Digest: 9ieT0U1viyh1UPTXkKsgthAFh9U=
+
+Name: assets/IAP_texts
+SHA1-Digest: 5YjC0muiPS+n/WL3ZNXILbtmwX0=
+
+Name: res/drawable/com_facebook_button_login_background.xml
+SHA1-Digest: byk/nAiEsoDeFhu5yHqDiv8soFg=
+
+Name: res/drawable/close_but.png
+SHA1-Digest: QlxPeF+Z0Beytq1Tdjb+MacVdLo=
+
+Name: res/layout/iap_layout_osconfirmation_directiap.xml
+SHA1-Digest: envT57r9he/rJBi1JzKhGG9MmeY=
+
+Name: res/layout/progress_dialog.xml
+SHA1-Digest: qVwdAKo7F9k8+H7TC3FR8akb36U=
+
+Name: res/layout/tapjoy_virtualgoods_row.xml
+SHA1-Digest: hTsg/cJ4X6CnFVgH6bEKkEuoUyw=
+
+Name: res/drawable-xhdpi-v4/ic_launcher.png
+SHA1-Digest: 9ieT0U1viyh1UPTXkKsgthAFh9U=
+
+Name: res/drawable-hdpi-v4/com_facebook_close.png
+SHA1-Digest: vzoVwUXnEtJQCL4582EeDreqvIA=
+
+Name: res/mipmap/ic_pn8.png
+SHA1-Digest: Qc7yUsaB0Opu4k3vl/tiTaKKpm8=
+
+Name: res/layout/com_facebook_login_fragment.xml
+SHA1-Digest: 6KQRHXyHjlvcDi2dqzs+d7TtKkA=
+
+Name: res/layout/com_facebook_tooltip_bubble.xml
+SHA1-Digest: X0XpMkUvqU8pOwMTo6JlZpr4apw=
+
+Name: res/drawable-hdpi-v4/ic_launcher.png
+SHA1-Digest: 9ieT0U1viyh1UPTXkKsgthAFh9U=
+
+Name: res/drawable-mdpi-v4/com_facebook_profile_picture_blank_square.p
+ ng
+SHA1-Digest: ii3g4mqHjQXtghNZE1cibJA1Jbs=
+
+Name: res/drawable/unleftarrow.png
+SHA1-Digest: 1Z7PY/MBm9S+EGPZ/PLov7esPfY=
+
+Name: res/layout/activity_offer_wall.xml
+SHA1-Digest: RMvsxLkvFst+UwU0huz8HjsHZ+I=
+
+Name: res/drawable/ic_launcher.png
+SHA1-Digest: Qc7yUsaB0Opu4k3vl/tiTaKKpm8=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_blue_bottomnub.png
+SHA1-Digest: FjSt9VmG3rJcEKqLE/rx5YZVO8w=
+
+Name: res/mipmap-ldpi-v4/ic_launcher.png
+SHA1-Digest: 3pMYqmFVl22cSIA7iDgAH1N9X0s=
+
+Name: res/drawable-hdpi-v4/com_facebook_button_icon_blue.png
+SHA1-Digest: k5/RWbmFldXExc1EpbPik52+y5o=
+
+Name: res/drawable-xhdpi-v4/pn_status_icon.png
+SHA1-Digest: 9ZabLfSioNQ5nZzTDxtG1gtLBkY=
+
+Name: res/drawable/com_facebook_favicon_blue.xml
+SHA1-Digest: wkcpA52IG7AXQtVVkkY579HAroQ=
+
+Name: lib/armeabi/libnativeU.so
+SHA1-Digest: 8tb0YaXOZTnbj1jLbnodAqqX32w=
+
+Name: res/drawable-mdpi-v4/german_buy_button.xml
+SHA1-Digest: Bn0ZFgpoJ7eqibvRohkybktH0Iw=
+
+Name: res/mipmap-mdpi-v4/ic_pn8.png
+SHA1-Digest: 5wLAhsIZTGaXW2hOwOGjISKbCyc=
+
+Name: res/layout-v16/com_facebook_device_auth_dialog_fragment.xml
+SHA1-Digest: 5J4qisb4/oVPDhVFX6HspbosvIc=
+
+Name: res/drawable-xhdpi-v4/com_facebook_close.png
+SHA1-Digest: xhXGhiVJ589EYAbFZ106bjJ2Cg8=
+
+Name: res/color/com_facebook_button_text_color.xml
+SHA1-Digest: /wCyIudEksHsr9pz1W6VcE99Osc=
+
+Name: res/drawable/pn_status_icon.png
+SHA1-Digest: n9o/bdnpiMHutuUulut2imPWvc0=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_black_bottomnub.png
+SHA1-Digest: 0GmvJiNX8tnBGxZZVE7SEm7yJ2U=
+
+Name: res/drawable-xxhdpi-v4/com_facebook_button_icon_white.png
+SHA1-Digest: rLmxmecNDDLjueGOeuv6V3Ver0A=
+
+Name: res/layout-v16/com_facebook_smart_device_dialog_fragment.xml
+SHA1-Digest: TgJwWYyrdQjcXbegfPhiBTCeTVA=
+
+Name: res/drawable-xxhdpi-v4/tw_widget_progressbar_holo_light.png
+SHA1-Digest: vkHYQx3gmO466TTJB8KlYBktJSg=
+
+Name: res/drawable-mdpi-v4/com_facebook_button_icon_blue.png
+SHA1-Digest: Z7xVgTgqFPSHVotSIRwGooK8j+A=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_blue_background.9.png
+SHA1-Digest: catelxgP4Vurpy+V7+L3PNxSwKk=
+
+Name: res/drawable-hdpi-v4/com_facebook_button_like_icon_selected.png
+SHA1-Digest: 7+QnD3HiFTWwQaP7O/S99NAll34=
+
+Name: res/layout/iap_layout_osselection_sms_method_ar.xml
+SHA1-Digest: QYSkyppDm90tNgLnq29i3lfErME=
+
+Name: classes.dex
+SHA1-Digest: tRi1dy+et9SV+Y+u1+/J9NTQrjc=
+

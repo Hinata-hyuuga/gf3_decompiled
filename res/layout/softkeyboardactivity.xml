@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res/com.gameloft.android.ANMP.GloftGF2F.ListenerEditText">
+    <com.gameloft.android.ANMP.GloftGF2F.ListenerEditText android:textColor="#444" android:textColorHint="#fff" android:gravity="left|top" android:id="@id/editText" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="500.0dp" android:layout_marginTop="100.0dp" android:ems="500" android:inputType="text" />
+</merge>

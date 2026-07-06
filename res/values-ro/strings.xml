@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="string_app_name">100% Games!</string>
+    <string name="string_error_io_exception">Eroare la descărcarea fișierului. Imposibil de scris în spațiul de stocare extern. Verifică dacă există spațiu liber.</string>
+    <string name="string_error_exception">"Descărcarea jocului a întâmpinat o problemă.
+Te rugăm să încerci din nou."</string>
+    <string name="string_network_error">Conectarea la server a eșuat. Te rugăm să verifici rețeaua și să încerci din nou.</string>
+    <string name="string_downloading">Descărcare în curs...</string>
+    <string name="string_download_finish_dialog_successfull">Descărcare reușită.</string>
+    <string name="string_button_update">Update</string>
+    <string name="string_button_cancel">Cancel</string>
+    <string name="string_ask_new_version">"A new version of the widget is available.
+Please update to stay tuned for our latest games."</string>
+    <string name="string_confirmation_exit">Sigur dorești să renunți?</string>
+    <string name="string_confirmation_cancel">Sigur doreşti să anulezi?</string>
+    <string name="string_COMMAND_YES">Da</string>
+    <string name="string_COMMAND_NO">Nu</string>
+</resources>
